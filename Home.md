@@ -1,1 +1,6 @@
-Welcome to the SistemaBocaUrna wiki!
+# Welcome to the SistemaBocaUrna wiki!
+
+
+texto
+
+## subtitulo
